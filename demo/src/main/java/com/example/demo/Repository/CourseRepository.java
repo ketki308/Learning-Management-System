@@ -15,7 +15,7 @@ public interface CourseRepository extends JpaRepository<Courses,Integer> {
 
     Optional<Courses> findByCourseName(String courseName);
 
-    List<Courses> allCourses();
+    List<Courses> findAll();
 //    makeCourse, deleteCourse, and modifyCourse are not valid derived Spring Data repository methods.
 //    Declare custom operations with @Query or implement them in a service.
 //    Optional<Courses> makeCourse(int courseId,int courseNumber,String courseName);

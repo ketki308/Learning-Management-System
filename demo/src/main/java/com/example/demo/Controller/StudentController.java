@@ -40,7 +40,7 @@ public class StudentController {
 
     @GetMapping("courses")
     public List<Courses> showAllCourses(){
-        return courseRepository.allCourses();
+        return courseRepository.findAll();
     }
 
     @PostMapping("enroll")

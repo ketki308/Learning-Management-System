@@ -9,7 +9,7 @@ import java.util.Optional;
 @Repository
 public interface StudentRepository extends JpaRepository<Students,Integer> {
 
-    Optional<Students> findById(int studentId);
+    Optional<Students> findById(Integer studentId);
 
     Optional<Students> findByEmail(String email);
 }
