@@ -1,0 +1,17 @@
+Use:
+
+Optional<T> when at most one entity can match, such as:
+findById(...)
+findByEmail(...)
+findByCourseName(...)
+A unique database field
+
+
+List<T> when multiple entities may match, such as:
+findByStatus(...)
+findByStudent(...)
+findByCourse(...)
+
+
+Also note: remove redundant findById(...) declarations. JpaRepository<Entity, Integer> already provides findById(Integer).
+Use List<Enrollment> for status queries as you did; if a status could never have duplicates, only then keep Optional.
